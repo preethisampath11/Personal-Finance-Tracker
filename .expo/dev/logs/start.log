@@ -1,0 +1,26 @@
+{"_e":"root:init","_t":1783402876990,"format":"v0-jsonl","version":"57.0.4"}
+{"_e":"env:mode","_t":1783402876993,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783402877004,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783402878286,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783402879703,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783402893911,"atlas":false,"workers":8,"host":"::","port":8081}
+{"_e":"metro:client_log","_t":1783403007946,"level":"error","data":["Project is incompatible with this version of Expo Go\n\nThis project requires a newer version of Expo Go.\n\nHow to fix this error:\nDownload the latest version of Expo Go from the Play Store."]}
+{"_e":"root:init","_t":1783403054689,"format":"v0-jsonl","version":"57.0.4"}
+{"_e":"env:mode","_t":1783403054692,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783403054701,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783403055551,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783403056909,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783403071312,"atlas":false,"workers":8,"host":"::","port":8081}
+{"_e":"root:init","_t":1783403119186,"format":"v0-jsonl","version":"57.0.4"}
+{"_e":"env:mode","_t":1783403119190,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783403119198,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783403120085,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783403121549,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783403132736,"atlas":false,"workers":8,"host":"::","port":8081}
+{"_e":"metro:client_log","_t":1783403136068,"level":"error","data":["Project is incompatible with this version of Expo Go\n\nThis project requires a newer version of Expo Go.\n\nHow to fix this error:\nDownload the latest version of Expo Go from the Play Store."]}
+{"_e":"root:init","_t":1783403174672,"format":"v0-jsonl","version":"57.0.4"}
+{"_e":"env:mode","_t":1783403174675,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783403174681,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783403382835,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783403386003,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783403401151,"atlas":false,"workers":8,"host":"::","port":8082}
